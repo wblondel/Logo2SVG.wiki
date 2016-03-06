@@ -1,5 +1,3 @@
-# List of commands
-
 ## Basic Commands
 ### fd x / forward x
 x : int or float
